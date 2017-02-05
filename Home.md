@@ -19,7 +19,7 @@ In Munki mode, only the jamJAR postflight is needed. The postflight will not mod
 
 # Requirements
 
-To start using jamJAR, the following prerequisites must be met:
+To start using jamJAR, the following requirements must be met:
 
 * A working & tested [Munki](https://github.com/munki/munki) setup.
 * When used in the standard mode, a working & tested [Jamf Pro](https://www.jamf.com/products/jamf-pro/) instance is also needed.
