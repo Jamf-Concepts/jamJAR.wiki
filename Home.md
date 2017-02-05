@@ -22,5 +22,5 @@ In Munki mode, only the jamJAR postflight is needed. The postflight will not mod
 To start using jamJAR, the following requirements must be met:
 
 * A working & tested [Munki](https://github.com/munki/munki) setup.
-* When used in the standard mode, a working & tested [Jamf Pro](https://www.jamf.com/products/jamf-pro/) instance is also needed.
-* When used in Munki mode, a notification application like [terminal-notifier](https://github.com/julienXX/terminal-notifier)
+* When used in the [Standard mode](https://github.com/dataJAR/jamJAR/wiki#standard-mode), a working & tested [Jamf Pro](https://www.jamf.com/products/jamf-pro/) instance is also needed.
+* When used in [Munki mode](https://github.com/dataJAR/jamJAR/wiki#munki-mode), a notification application like [terminal-notifier](https://github.com/julienXX/terminal-notifier)
