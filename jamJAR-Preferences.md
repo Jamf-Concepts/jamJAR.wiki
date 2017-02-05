@@ -83,6 +83,8 @@ The path of the application sending the notifications.
 
 Currently only [terminal-notifier](https://github.com/julienXX/terminal-notifier) & Jamf Pro's Management Action have been tested.
 
+If this is defined within jamJAR preferences but is missing, then no notifications are sent when a user is logged in. The only notifications will be from Munki status over the loginwindow.
+
 Defaults to Management Action.
 
 ### notifier_sender_id
