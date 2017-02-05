@@ -71,7 +71,11 @@ Defaults to `jamJAR`
 
 ### notifier_msg_uptodate
 
+![](https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR-latest.png)
+
 The notification text to display when a jamJAR policy is initiated via Self Service & the title attempted to install is up-to-date.
+
+This requires 1 string placeholders (`%s`), which defaults to Item Name (i.e. Google Chrome).
 
 ### notifier_path
 
