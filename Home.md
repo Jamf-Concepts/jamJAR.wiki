@@ -1,4 +1,4 @@
-# Prerequisites
+# Requirements
 
 To start using jamJAR, the following prerequisites must be met:
 
