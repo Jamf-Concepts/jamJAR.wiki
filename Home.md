@@ -1,3 +1,9 @@
+<p align="center">
+   <img src="https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR.png" height="100" >
+   <br>
+   <em><small>I have a Jamf, I have a Munki... uh... jamJAR!</small></em>
+ </p>
+
 # Overview
 
 jamJAR is a project that has two modes:
