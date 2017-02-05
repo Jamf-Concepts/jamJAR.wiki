@@ -1,5 +1,5 @@
 ### Introduction
 * [Overview](https://github.com/dataJAR/jamJAR/wiki#overview)
- * [Standard Mode](https://github.com/dataJAR/jamJAR/wiki/Introduction#standard-mode)
- * [Munki Mode](https://github.com/dataJAR/jamJAR/wiki/Introduction#munki-mode)
+* [Standard Mode](https://github.com/dataJAR/jamJAR/wiki/Introduction#standard-mode)
+* [Munki Mode](https://github.com/dataJAR/jamJAR/wiki/Introduction#munki-mode)
 * [Requirements](https://github.com/dataJAR/jamJAR/wiki/Introduction#requirements)
