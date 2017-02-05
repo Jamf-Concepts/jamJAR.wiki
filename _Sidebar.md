@@ -5,6 +5,6 @@
 * [Requirements](https://github.com/dataJAR/jamJAR/wiki/Introduction#requirements)
 * [Setup](https://github.com/dataJAR/jamJAR/wiki/Introduction#Setup)
 
-### Setup
+### Client Setup
 * [[Munki Preferences]]
 * [[jamJAR Preferences]]
