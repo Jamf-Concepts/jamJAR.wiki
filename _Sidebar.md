@@ -12,4 +12,5 @@
 
 ### Jamf Pro Setup
 * Script
+* Policy
 * EA
