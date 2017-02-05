@@ -34,5 +34,5 @@ To start using jamJAR, the following requirements must be met:
 With the above [Requirements](https://github.com/dataJAR/jamJAR/wiki/Introduction#requirements) met, we can now look at setting up things client side.
 
 This is covered in the following:
-* Munki Setup
-* jamJAR Setup
+* [[Munki Preferences]]
+* [[jamJAR Preferences]]
