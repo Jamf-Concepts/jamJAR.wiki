@@ -1,6 +1,6 @@
 ### Introduction
 
-This page details the client side installation of jamJAR
+This page details the client side installation of jamJAR.
 
 ### LocalOnlyManifest
 
