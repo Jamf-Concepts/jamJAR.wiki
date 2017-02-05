@@ -36,3 +36,8 @@ With the above [Requirements](https://github.com/dataJAR/jamJAR/wiki/Introductio
 This is covered in the following:
 * [[Munki Preferences]]
 * [[jamJAR Preferences]]
+
+# Jamf Pro Setup
+* [[Script]]
+* [[Policy]]
+* [[Extension Attribute]]
