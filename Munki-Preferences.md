@@ -1,1 +1,46 @@
-Munki Setup
+### Introduction
+
+A full list of Munki's preference keys can be found at: [https://github.com/munki/munki/wiki/Preferences](https://github.com/munki/munki/wiki/Preferences)
+
+If using jamJAR in [standard mode](https://github.com/dataJAR/jamJAR/wiki#standard-mode), then the following preferences for Munki should be set.
+
+### Example
+
+```
+<key>AppleSoftwareUpdatesOnly</key>
+<false/>
+<key>ClientIdentifier</key>
+<string>arbitrary_name</string>
+<key>InstallAppleSoftwareUpdates</key>
+<false/>
+<key>LocalOnlyManifest</key>
+<string>Manifest.plist</string>
+<key>ManagedInstallDir</key>
+<string>/Library/Managed Installs</string>
+<key>SoftwareRepoURL</key>
+<string>http://munkiwebserver/repo</string>
+<key>SuppressAutoInstall</key>
+<false/>
+<key>SuppressStopButtonOnInstall</key>
+<false/>
+<key>SuppressUserNotification</key>
+<true/>
+```
+
+### AppleSoftwareUpdatesOnly
+
+This key when set to True, only installs updates from an Apple Software Update server. No munki repository is needed or used.
+
+### ClientIdentifier
+
+Set this to either a manifest name that is within the Munki Repo & just contains the catalogs that hold items you wish to deploy via jamJAR, or leave blank to use the defaults of: fully-qualified hostname, "short" hostname, serial number and finally, "site_default".
+
+**NOTE:** jamJAR does not set catalogs in the clients manifest, so create a manifest or edit the site_default to contain the catalogs you wish jamJAR to grab items from.
+
+### InstallAppleSoftwareUpdates
+
+Currently, jamJAR has not been tested with Apple Software Updates. Therefore this key should be set to false for now.
+
+### LocalOnlyManifest
+
+When a LocalOnlyManifest is defined, Munki will use this over a manifest found within the Munki repo. The manifest that matches the ClientIdentifier is then only used for retrieving the Catalogs to search for items within.
