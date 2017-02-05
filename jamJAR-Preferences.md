@@ -6,6 +6,8 @@ This can be set via defaults, a plist or (strongly recommended) a profile.
 
 This profile should be installed at the Computer level.
 
+If any keys are not set, then the below defaults are used.
+
 ### Defaults
 
 ```
@@ -37,4 +39,48 @@ This is the directory in which the jamJAR.log is created, this is created via th
 
 Set to `True` to enable [Munki Mode](https://github.com/dataJAR/jamJAR/wiki#munki-mode-experimental-testers-needed--prs-wanted)
 
-### 
+### notifier_msg_installed
+
+![](https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR-installed.png)
+
+The notification text to display when an item is installed, this requires 2 string placeholders (`%s`). 
+
+These are then passed the following:
+1. Item Name (i.e. Google Chrome).
+2. Item Version (i.e. 56.0.2924.87).
+
+### notifier_msg_nopending
+
+![](https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR-noupdates.png)
+
+The notification text to display when all pending updates have been installed.
+
+### notifier_msg_pending
+
+![](https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR-pending.png)
+
+The notification text to display when there are updates pending.
+
+Currently blocking apps or apps requiring a restart action will all trigger this notification.
+
+### notifier_msg_title
+
+The notification texts title. 
+
+Defaults to `jamJAR`
+
+### notifier_msg_uptodate
+
+The notification text to display when a jamJAR policy is initiated via Self Service & the title attempted to install is up-to-date.
+
+### notifier_path
+
+The path of the application sending the notifications.
+
+Currently only [terminal-notifier](https://github.com/julienXX/terminal-notifier) & Jamf Pro's Management Action have been tested.
+
+Defaults to Management Action.
+
+### notifier_sender_id
+
+The bundle ID of the application that sent the notification, this is only used for [terminal-notifier](https://github.com/julienXX/terminal-notifier), but seems that Jamf Pro's Management Action ignores this if sent.
