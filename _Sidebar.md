@@ -8,3 +8,7 @@
 ### Client Setup
 * [[Munki Preferences]]
 * [[jamJAR Preferences]]
+
+### Jamf Pro Setup
+* Script
+* EA
