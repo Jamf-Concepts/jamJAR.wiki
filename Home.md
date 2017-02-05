@@ -29,7 +29,7 @@ To start using jamJAR, the following requirements must be met:
 * When used in the [Standard mode](https://github.com/dataJAR/jamJAR/wiki#standard-mode), a working & tested [Jamf Pro](https://www.jamf.com/products/jamf-pro/) instance is also needed.
 * When used in [Munki mode](https://github.com/dataJAR/jamJAR/wiki#munki-mode), a notification application like [terminal-notifier](https://github.com/julienXX/terminal-notifier)
 
-# Setup
+# Client Setup
 
 With the above [Requirements](https://github.com/dataJAR/jamJAR/wiki/Introduction#requirements) met, we can now look at setting up things client side.
 
