@@ -1,13 +1,7 @@
-# jamJAR
+# Prerequisites
 
-<p align="center">
-  <img src="https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR.png">
-  <br>
-  <em><small>I have a Jamf, I have a Munki... uh... jamJAR!</small></em>
-</p>
+To start using jamJAR, the following prerequisites must be met:
 
-## Introduction
-
-jamJAR is a solution that applies out of the box thinking & lean methodologies to macOS "patch management".
-
-This holistic approach synergises jamf, autopkg & munki into an aggregated convergence that cherry-picks functionality from each products core competency to create an innovative, scalable & modular update framework.
+* A working & tested [Munki](https://github.com/munki/munki) setup.
+* When used in the standard mode, a working & tested [Jamf Pro](https://www.jamf.com/products/jamf-pro/) instance is also needed.
+* When used in Munki mode, a notification application like [terminal-notifier](https://github.com/julienXX/terminal-notifier)
