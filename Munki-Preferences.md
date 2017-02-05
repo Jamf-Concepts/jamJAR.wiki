@@ -15,14 +15,6 @@ If using jamJAR in [standard mode](https://github.com/dataJAR/jamJAR/wiki#standa
 <false/>
 <key>LocalOnlyManifest</key>
 <string>Manifest.plist</string>
-<key>ManagedInstallDir</key>
-<string>/Library/Managed Installs</string>
-<key>SoftwareRepoURL</key>
-<string>http://munkiwebserver/repo</string>
-<key>SuppressAutoInstall</key>
-<false/>
-<key>SuppressStopButtonOnInstall</key>
-<false/>
 <key>SuppressUserNotification</key>
 <true/>
 ```
@@ -43,4 +35,12 @@ Currently, jamJAR has not been tested with Apple Software Updates. Therefore thi
 
 ### LocalOnlyManifest
 
-When a LocalOnlyManifest is defined, Munki will use this over a manifest found within the Munki repo. The manifest that matches the ClientIdentifier is then only used for retrieving the Catalogs to search for items within.
+When a LocalOnlyManifest is defined, Munki will use this over a manifest found within the Munki repo. The manifest that matches the [ClientIdentifier](https://github.com/dataJAR/jamJAR/wiki/Munki-Preferences#clientidentifier) is then only used for retrieving the Catalogs to search for items within.
+
+### ManagedInstallDir
+
+By default, Munki sets this to `/Library/Managed Installs/`, this can be changed by the admin & if changed. jamJAR will pick up the path that the admin defines.
+
+### SuppressUserNotification
+
+Set this to `True` to stop Munki from launching Managed Software Centre when updates are available or pending.
