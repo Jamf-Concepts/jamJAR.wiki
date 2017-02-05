@@ -11,6 +11,6 @@
 * [[Client Installation]]
 
 ### Jamf Pro Setup
-* Script
-* Policy
-* EA
+* [[Script]]
+* [[Policy]]
+* [[Extension Attribute]]
