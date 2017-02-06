@@ -39,7 +39,7 @@ fi
 
 ### Scripts
 
-A jamJAR policy will need to include (jamJAR's script)[https://github.com/dataJAR/jamJAR/wiki/Script] with at least one of the parameters defined.
+A jamJAR policy will need to include [jamJAR's script](https://github.com/dataJAR/jamJAR/wiki/Script) with at least one of the parameters defined.
 
 This script should be set to run `After.`
 
