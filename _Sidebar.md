@@ -16,7 +16,8 @@
 * [[Extension Attribute]]
 
 ### How It Works
-* [[Policy Execution]]
+* [[Standard Mode]]
+* Munki Mode (to come)
 
 ### To Do
 * [[To Do]]
