@@ -10,7 +10,7 @@ This only needs defining in advance, not creating.
 
 ### jamJAR Postflight Installation
 
-The jamJARs [postflight](https://github.com/dataJAR/jamJAR/tree/master/postflight) should be installed within `/usr/local/munki/` with ownership of root:wheel & a mode 755.
+The jamJAR's [postflight](https://github.com/dataJAR/jamJAR/tree/master/postflight) should be installed within `/usr/local/munki/` with ownership of root:wheel & a mode 755.
 
 ### Notification App
 
