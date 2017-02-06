@@ -45,6 +45,9 @@ If Munki's ManagedInstallReport.plist contains any items within it's `Warnings` 
 
 If Munki has ran via one of it's usual scheduled runs, then the number of items in this array is noted.
 
+### Updating Inventory
+
+If any items were found in either the `InstallResults`, `InstallResults`, `RemovalResults` or `RemovedItems` arrays, then a recon is ran. This updates the client record within Jamf Pro.
 
 ### Removing Items
 
