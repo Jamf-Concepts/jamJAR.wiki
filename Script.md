@@ -1,6 +1,6 @@
 ### Introduction
 
-This page details jamJAR's script, which can found [here.](https://github.com/dataJAR/jamJAR/tree/master/script).
+This page details jamJAR's script, which can found [here.](https://github.com/dataJAR/jamJAR/tree/master/script)
 
 ### Parameters
 
