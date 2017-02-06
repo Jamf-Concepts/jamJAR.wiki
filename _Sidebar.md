@@ -18,6 +18,7 @@
 ### How It Works
 * [[Standard Mode]]
 * Munki Mode (to come)
+* [[Logging]]
 
 ### To Do
 * [[To Do]]
