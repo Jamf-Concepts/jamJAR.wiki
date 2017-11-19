@@ -1,6 +1,6 @@
 ### Introduction
 
-This page details what actions jamJAR takes when Munki runs, when run under [standard mode](https://github.com/dataJAR/jamJAR/wiki#standard-mode).
+This page details what actions jamJAR takes when Munki runs.
 
 ### Postflight
 
