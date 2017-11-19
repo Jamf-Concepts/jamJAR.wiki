@@ -35,10 +35,6 @@ If any keys are not set, then the below defaults are used.
 
 This is the directory in which the jamJAR.log is created, this is created via the jamJAR postflight after every run. The log rotates at midnight & appends the date to the old file.
 
-### munki_mode (experimental, testers needed & PR's wanted!)
-
-Set to `True` to enable [Munki Mode](https://github.com/dataJAR/jamJAR/wiki#munki-mode-experimental-testers-needed--prs-wanted)
-
 ### notifier_msg_installed
 
 ![](https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR-installed.png)
