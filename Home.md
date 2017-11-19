@@ -18,8 +18,7 @@ Jamf Pro updates items in a Mac Clients jamJAR LocalOnlyManifest & then runs Mun
 To start using jamJAR, the following requirements must be met:
 
 * A working & tested [Munki](https://github.com/munki/munki) setup.
-* When used in the [Standard mode](https://github.com/dataJAR/jamJAR/wiki#standard-mode), a working & tested [Jamf Pro](https://www.jamf.com/products/jamf-pro/) instance is also needed.
-* When used in [Munki mode](https://github.com/dataJAR/jamJAR/wiki#munki-mode), a notification application like [terminal-notifier](https://github.com/julienXX/terminal-notifier)
+* A working & tested [Jamf Pro](https://www.jamf.com/products/jamf-pro/) instance is also needed.
 
 # Client Setup
 
