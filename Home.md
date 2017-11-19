@@ -17,10 +17,6 @@ In this mode, Jamf Pro updates items in a Mac Clients jamJAR LocalOnlyManifest &
 * Sends a notification that installs are pending & advises a logout.
 * Updates the clients inventory on Jamf Pro, & the optional jamJAR extension attribute.
 
-### Munki Mode (experimental, testers needed & PR's wanted!)
-
-In Munki mode, only the jamJAR postflight is needed. The postflight will not modify the clients manifest, but notifications will be sent if the criteria for sending notifications has been met.
-
 # Requirements
 
 To start using jamJAR, the following requirements must be met:
