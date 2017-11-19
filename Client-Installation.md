@@ -4,7 +4,7 @@ This page details the client side installation of jamJAR.
 
 ### LocalOnlyManifest
 
-If we're in [standard mode](https://github.com/dataJAR/jamJAR/wiki#standard-mode) & a [LocalOnlyManifest](https://github.com/dataJAR/jamJAR/wiki/Munki-Preferences#localonlymanifest) is defined within the ManagedInstalls.plist, then this will either be amended or created when jamJAR's postflight is run.
+As the jamJAR process is modifying a [LocalOnlyManifest](https://github.com/dataJAR/jamJAR/wiki/Munki-Preferences#localonlymanifest), this needs to be defined is defined within the ManagedInstalls.plist.
 
 This only needs defining in advance, not creating.
 
