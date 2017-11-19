@@ -14,5 +14,5 @@
 * [[Extension Attribute]]
 
 ### How It Works
-* [[Standard Mode]]
+* [[Step by Step]]
 * [[Logging]]
