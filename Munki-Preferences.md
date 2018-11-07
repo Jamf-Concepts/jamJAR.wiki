@@ -2,7 +2,7 @@
 
 A full list of Munki's preference keys can be found at: [https://github.com/munki/munki/wiki/Preferences](https://github.com/munki/munki/wiki/Preferences)
 
-When using munch in the context of jamJAR, the following preferences for Munki should be set.
+When using Munki in the context of jamJAR, the following preferences for Munki should be set.
 
 ### Example
 
