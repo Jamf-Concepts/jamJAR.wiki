@@ -12,6 +12,8 @@ Parameters $4, $5, $6 & $7 need to have the ItemName from within the Munki repo 
 
 If the $4 parameter is defined, this item is added to the [LocalOnlyManifest's](https://github.com/dataJAR/jamJAR/wiki/Munki-Preferences#localonlymanifest) managed_installs array.
 
+This will result in jamJAR instructing Munki to install the App (if not already installed), and to continuing patching it using updates in the Munki repo (if already installed).
+
 ### $5 (Remove from installs)
 
 If the $5 parameter is defined, this item is removed from the [LocalOnlyManifest's](https://github.com/dataJAR/jamJAR/wiki/Munki-Preferences#localonlymanifest) managed_installs array.
@@ -19,6 +21,8 @@ If the $5 parameter is defined, this item is removed from the [LocalOnlyManifest
 ### $6 (Add to uninstalls)
 
 If the $6 parameter is defined, this item is added to the [LocalOnlyManifest's](https://github.com/dataJAR/jamJAR/wiki/Munki-Preferences#localonlymanifest) managed_uninstalls array.
+
+This will result in jamJAR instructing Munki to uninstall the App using the method specified in the [pkginfo](https://github.com/munki/munki/wiki/Supported-Pkginfo-Keys) file (if already installed), or to will do nothing (if not installed).
 
 ### $7 (Remove from uninstalls)
 
