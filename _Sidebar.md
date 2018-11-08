@@ -18,6 +18,7 @@
 * [[Logging]]
 
 ### Deployment
+* [[Munki for the Jamf Admin]]
 
 ### Stupid jamJAR Tricks
 * [[Install Cached Packages]]
