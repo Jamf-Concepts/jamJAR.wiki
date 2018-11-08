@@ -12,8 +12,8 @@ If you happen to be using a tool like [autopkg](https://github.com/autopkg/autop
 
 Additionally, some software have additional requirements - a particular driver or other software being already installed, or the prior software version being uninstalled before the new version - which make it challenging and clunky to maintain in Jamf.
 
-Munki helps you address this by including preferences like `requires` and [`update_for`](https://github.com/munki/munki/wiki/Pkginfo-Files#update_for) to ensure software is installed in a particular order, `minimum_os_version` so you don't inadvertently install a patch that's not supported by the running macOS version, as well as a plethora of scripts tied to the software title itself (rather than tacked on to a policy) as part of the install or uninstall.
+Munki helps you address this by including preferences like [`requires`](https://github.com/munki/munki/wiki/Pkginfo-Files#requires) and [`update_for`](https://github.com/munki/munki/wiki/Pkginfo-Files#update_for) for your software to ensure it's installed in a particular order, `minimum_os_version` so you don't inadvertently install a patch that's not supported by the running macOS version, as well as a plethora of scripts tied to the software title itself (rather than tacked on to a policy) as part of the install or uninstall.  See the [full list of munki preference keys](https://github.com/munki/munki/wiki/Supported-Pkginfo-Keys#keys).
 
 Long story short, we **need** a munki to help us be better admins!
 
-## 
+## So I Need a Munki ...
