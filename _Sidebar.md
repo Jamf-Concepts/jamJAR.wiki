@@ -16,3 +16,6 @@
 ### How It Works
 * [[Step by Step]]
 * [[Logging]]
+
+### Stupid jamJAR Tricks
+* [[Install Cached Packages]]
