@@ -2,15 +2,15 @@
 
 This page details what actions jamJAR takes when Munki runs.
 
-### Postflight
-
-jamJAR's postflight runs after Munki runs. This is after the various methods that can trigger Munki to run.
-
 ### ManagedInstallReport.plist
 
 Munki creates ManagedInstallReport.plist within it's Managed Installs directory after every Munki run, but before the jamJAR postflight is ran.
 
 It's this plist that jamJAR groks & then uses that information to perform any actions.
+
+### Postflight
+
+jamJAR's postflight runs after Munki runs. This is after the various methods that can trigger Munki to run.
 
 ### Pending Items
 
