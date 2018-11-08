@@ -6,7 +6,7 @@ As this software is subject to change by Apple, it's not a great long-term solut
 
 ## Solution
 
-If you are using something like reposado to mirror Apple's Software Update content and [enable munki to install these available updates for you](https://github.com/munki/munki/wiki/Apple-Software-Updates-With-Munki), you can use this in combination with jamJAR to install this available content after the initial software install.
+If you are using something like [reposado](https://github.com/wdas/reposado) to mirror Apple's Software Update content and [enable munki to install these available updates for you](https://github.com/munki/munki/wiki/Apple-Software-Updates-With-Munki), you can use this in combination with jamJAR to install this available content after the initial software install.
 
 ## Use Case(s)?
 
