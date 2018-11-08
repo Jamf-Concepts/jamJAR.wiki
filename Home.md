@@ -32,3 +32,7 @@ This is covered in the following:
 * [[Script]]
 * [[Policy]]
 * [[Extension Attribute]]
+
+# How it Works
+
+* [[Step-by-Step]]
