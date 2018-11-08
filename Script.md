@@ -14,7 +14,7 @@ If the $4 parameter is defined, this item is added to the [LocalOnlyManifest's](
 
 ### $5 (Remove from installs)
 
-If the $5 parameter is defined, this item is removed to the [LocalOnlyManifest's](https://github.com/dataJAR/jamJAR/wiki/Munki-Preferences#localonlymanifest) managed_installs array.
+If the $5 parameter is defined, this item is removed from the [LocalOnlyManifest's](https://github.com/dataJAR/jamJAR/wiki/Munki-Preferences#localonlymanifest) managed_installs array.
 
 ### $6 (Add to uninstalls)
 
@@ -22,7 +22,7 @@ If the $6 parameter is defined, this item is added to the [LocalOnlyManifest's](
 
 ### $7 (Remove from uninstalls)
 
-If the $7 parameter is defined, this item is removed to the [LocalOnlyManifest's](https://github.com/dataJAR/jamJAR/wiki/Munki-Preferences#localonlymanifest) managed_uninstalls array.
+If the $7 parameter is defined, this item is removed from the [LocalOnlyManifest's](https://github.com/dataJAR/jamJAR/wiki/Munki-Preferences#localonlymanifest) managed_uninstalls array.
 
 ### $8 (Yolo Mode)
 
