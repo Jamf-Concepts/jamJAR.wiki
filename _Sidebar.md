@@ -20,3 +20,4 @@
 ### Stupid jamJAR Tricks
 * [[Install Cached Packages]]
 * [[Performing an Erase and Install of Mojave with jamJAR]]
+* [[Install applicable Apple Software Updates for Apple Software]]
