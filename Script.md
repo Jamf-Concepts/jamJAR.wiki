@@ -6,7 +6,15 @@ This page details jamJAR's script, which can found [here.](https://github.com/da
 
 jamJAR's script has several parameters, for assignment when called via a Jamf Pro policy, these are detailed below.
 
-Parameters $4, $5, $6 & $7 need to have the ItemName from within the Munki repo (i.e. GoogleChrome).
+Parameters $4, $5, $6 & $7 need to have the ItemName for one or more items within the Munki repo (i.e. GoogleChrome).
+
+As of 1.2, you can supply one or more ItemNames into the parameters $4 - $7 below separated by commas and a space.
+
+ex. `GoogleChrome, Firefox, Slack`
+
+#### Parameter Length
+
+The character length of parameters supplied in Jamf scripts is currently limited to 255.  Anything beyond this length is cutoff.  There are several [feature requests](https://www.jamf.com/jamf-nation/search?query=parameter+limit&tag=&previousSearchableType=FEATURE_REQUEST&searchableType=FEATURE_REQUEST&searchableRange=ANY_TIME&searchableSort=MOST_RELEVANT&featureRequestStatusFilter=ALL_STATUSES&tagChoice=allTags) on Jamfnation to expand this, so if this is something you want to see definitely give them an upvote.
 
 ### $4 (Add to installs)
 
