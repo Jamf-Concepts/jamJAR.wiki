@@ -8,10 +8,10 @@ jamJAR combines Jamf Pro & Munki. Leveraging policies from Jamf Pro & the LocalO
 
 Jamf Pro updates items in a Mac Clients jamJAR LocalOnlyManifest & then runs Munki. After every Munki run, the jamJAR postflight then processes the ManagedInstallReport.plist found within the Managed Installs directory &, (based on conditions explained later), either:
 
-* Removes the item from the LocalOnlyManifest.
-* Sends a notification that the item has been installed.
+* Removes the item(s) from the LocalOnlyManifest.
+* Sends a notification that the item(s) have been installed.
 * Sends a notification that installs are pending & advises a logout.
-* Updates the clients inventory on Jamf Pro, & the optional jamJAR extension attribute.
+* If an install occurs, updates the clients inventory on Jamf Pro, & the optional jamJAR extension attribute.
 
 # Requirements
 
@@ -19,6 +19,8 @@ To start using jamJAR, the following requirements must be met:
 
 * A working & tested [Munki](https://github.com/munki/munki) setup.
 * A working & tested [Jamf Pro](https://www.jamf.com/products/jamf-pro/) instance is also needed.
+
+If you're a Jamf Admin and don't currently have [munki](https://github.com/munki/munki), have a look at [[Munki for the Jamf Admin]].
 
 # Client Setup
 
