@@ -18,28 +18,30 @@ Long story short, we **need** a munki to help make our jobs easier and be better
 
 ## So I Need a Munki ...
 
-Yes!  At the end of the day, munki depends on two things:
-
-1. A repository on a web server to store your munki stuff - aka a `munki_repo`
-2. Munki being installed on your managed Macs
+Yes!  At the end of the day, munki depends on [a few things](https://github.com/munki/munki/wiki#requirements).
 
 ### 1) Create a munki_repo
 
 Since you're using Jamf, you already have a configured distribution point (DP) which stores your software.  By default, Jamf uses SMB/AFS to mount the DP to your endpoints in order to download software, which is great.  However, you have the ability to use HTTP/HTTPS distribution as well.
 
-If you already have a web server setup for HTTP/HTTPS distribution, you're already ahead of the game and can simply repurpose this to server as your `munki_repo`.  If you're currently setup only for SMB/AFS mounting, that's OK, too.  You have a number of options for setting up a web server for use with munki:
+If you already have a web server setup for HTTP/HTTPS distribution, you're already ahead of the game and can simply repurpose this to server as your `munki_repo`.  If you're currently setup only for SMB/AFS mounting, that's OK, too.  You have a few options for setting up a web server for use with munki:
 
 1. Use a Docker container
+2. Setup a local web server of your choice
 
-If you're not familiar with Docker, this may not be your best first choice.  Although, you may decide to use this opportunity to get your feet wet, as there are several docker images ready and available to install.
+#### Use a Docker container
+
+If you're not familiar with Docker, this may not be your best first choice.  Although, you may decide to use this opportunity to get your feet wet, as there are several docker images ready and available to install for this purpose.
 
 * [macadmins/netboot-httpd](https://hub.docker.com/r/macadmins/netboot-httpd/)
+** Just a nginx web server
 * [macadmins/munki](https://hub.docker.com/r/macadmins/munki/)
+** Web server w/ munki out of the box
 
-Docker runs on all major platforms, so whether you're running Jamf on-prem a macOS, Windows, or Linux system, or work in the cloud, you can quickly install Docker pull a web server image.
+Docker runs on all major platforms, so you can quickly install Docker on your OS of choice, pull a web server image ...
 
 `docker pull <docker/imagename>`
 
+... and build yourself a container.
 
-
-The metadata for this software is stored 
+Before you build your container, you'll want to create your munkisort of persistent storage.  Mount your Jamf DP ... 
