@@ -34,9 +34,9 @@ If you already have a web server setup for HTTP/HTTPS distribution, you're alrea
 If you're not familiar with Docker, this may not be your best first choice.  Although, you may decide to use this opportunity to get your feet wet, as there are several docker images ready and available to install for this purpose.
 
 * [macadmins/netboot-httpd](https://hub.docker.com/r/macadmins/netboot-httpd/)
-** Just a nginx web server
+    * Just a nginx web server
 * [macadmins/munki](https://hub.docker.com/r/macadmins/munki/)
-** Web server w/ munki out of the box
+    * Web server w/ munki out of the box
 
 Docker runs on all major platforms, so you can quickly install Docker on your OS of choice, pull a web server image ...
 
