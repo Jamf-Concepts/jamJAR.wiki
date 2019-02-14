@@ -1,6 +1,6 @@
 ### Introduction
 * [Overview](https://github.com/dataJAR/jamJAR/wiki#overview)
-* [Requirements](https://github.com/dataJAR/jamJAR/wiki/Introduction#requirements)
+* [Requirements](https://github.com/dataJAR/jamJAR/wiki#requirements)
 * [Setup](https://github.com/dataJAR/jamJAR/wiki/Introduction#Setup)
 
 ### Client Setup
