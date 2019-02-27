@@ -24,3 +24,4 @@
 * [[Install Cached Packages]]
 * [[Performing an Erase and Install of Mojave with jamJAR]]
 * [[Install applicable Apple Software Updates for Apple Software]]
+* [[Possible conflicts between Jamf's Restricted Software and macOS installations]]
