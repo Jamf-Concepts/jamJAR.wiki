@@ -38,3 +38,13 @@ This is covered in the following:
 # How it Works
 
 * [[Step-by-Step]]
+
+# Deployment
+
+* [[Munki for the Jamf Admin]]
+
+# Stupid jamJAR Tricks
+
+* [[Install Cached Packages]]
+* [[Performing an Erase and Install of Mojave with jamJAR]]
+* [[Install applicable Apple Software Updates for Apple Software]]
