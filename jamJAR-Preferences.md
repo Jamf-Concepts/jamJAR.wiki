@@ -26,7 +26,7 @@ If any keys are not set, then the below defaults are used.
 <key>notifier_path</key>
 <string>/Library/Application Support/JAMF/bin/Management Action.app/Contents/MacOS/Management Action</string>
 <key>notifier_sender_id</key>
-<string>com.jamfsoftware.selfservice</string>
+<string>com.jamfsoftware.selfservice.mac</string>
 ```
 
 ### log_file_dir
