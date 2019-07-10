@@ -20,8 +20,6 @@ To start using jamJAR, the following requirements must be met:
 * A working & tested [Munki](https://github.com/munki/munki) setup.
 * A working & tested [Jamf Pro](https://www.jamf.com/products/jamf-pro/) instance is also needed.
 
-If you're a Jamf Admin and don't currently have [munki](https://github.com/munki/munki), have a look at [[Munki for the Jamf Admin]].
-
 # Client Setup
 
 With the above [Requirements](https://github.com/dataJAR/jamJAR/wiki/Introduction#requirements) met, we can now look at setting up things client side.
