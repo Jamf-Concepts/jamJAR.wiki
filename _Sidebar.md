@@ -17,9 +17,6 @@
 * [[Step by Step]]
 * [[Logging]]
 
-### Deployment
-* [[Munki for the Jamf Admin]]
-
 ### Stupid jamJAR Tricks
 * [[Install Cached Packages]]
 * [[Performing an Erase and Install of Mojave with jamJAR]]
