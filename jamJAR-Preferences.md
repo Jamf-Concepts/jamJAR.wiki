@@ -84,3 +84,5 @@ Defaults to Management Action.
 ### notifier_sender_id
 
 The bundle ID of the application that sent the notification, this is only used for [terminal-notifier](https://github.com/julienXX/terminal-notifier), but seems that Jamf Pro's Management Action ignores this if sent.
+
+If this preference is not configured, `com.jamfsoftware.selfservice` is used.
