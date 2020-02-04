@@ -2,7 +2,7 @@
 
 When deploying a macOS installer in an upgrade or erase and install workflow, the update process fails shortly after starting.
 
-If triggered via the command line (`/usr/local/munki/managedsoftwareupdate -vvv`), Munki will show one or both og the error codes:
+If triggered via the command line (`/usr/local/munki/managedsoftwareupdate -vvv`), Munki will show one or both of the below error codes:
 `startosinstall failed with return code 255`
 `/ is not a CoreStorage disk`
 
