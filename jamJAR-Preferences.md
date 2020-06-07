@@ -35,6 +35,10 @@ If any keys are not set, then the below defaults are used.
 
 This is the directory in which the jamJAR.log is created, this is created via the jamJAR postflight after every run. The log rotates at midnight & appends the date to the old file.
 
+### no_msg_category
+
+Titles installed by jamJAR with the category defined within this key will no send a notification.
+
 ### notifier_msg_installed
 
 ![](https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR-installed.png)
