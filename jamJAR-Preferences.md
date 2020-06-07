@@ -13,6 +13,8 @@ If any keys are not set, then the below defaults are used.
 ```
 <key>log_file_dir</key>
 <string>/var/log/</string>
+<key>no_msg_category</string>
+<string>secret category</string>
 <key>notifier_msg_installed</key>
 <string>%s %s has been installed</string>
 <key>notifier_msg_nopending</key>
