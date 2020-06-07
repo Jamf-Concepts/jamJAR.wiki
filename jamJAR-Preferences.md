@@ -37,7 +37,7 @@ This is the directory in which the jamJAR.log is created, this is created via th
 
 ### no_msg_category
 
-Titles installed by jamJAR with the category defined within this key will no send a notification.
+Titles installed by jamJAR with the category defined within this key will not post a notification.
 
 ### notifier_msg_installed
 
