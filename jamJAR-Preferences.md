@@ -29,6 +29,8 @@ If any keys are not set, then the below defaults are used.
 <string>/Library/Application Support/JAMF/bin/Management Action.app/Contents/MacOS/Management Action</string>
 <key>notifier_sender_id</key>
 <string>com.jamfsoftware.selfservice.mac</string>
+<key>datajar_notifier</key>
+<false/>
 ```
 
 ### log_file_dir
@@ -92,3 +94,9 @@ Defaults to Management Action.
 The bundle ID of the application that sent the notification, this is only used for [terminal-notifier](https://github.com/julienXX/terminal-notifier), but seems that Jamf Pro's Management Action ignores this if sent.
 
 If this preference is not configured, `com.jamfsoftware.selfservice` is used.
+
+### datajar_notifier
+
+Boolean that determines if jamjar should use the datajar notifier for notifications.
+
+Defaults to `False`
