@@ -19,6 +19,8 @@ If any keys are not set, then the below defaults are used.
 <string>secret category</string>
 <key>notifier_msg_installed</key>
 <string>%s %s has been installed</string>
+<key>notifier_msg_osupdatespending</key>
+<string>macOS Updates available. Click here for more details</string>
 <key>notifier_msg_nopending</key>
 <string>No updates pending</string>
 <key>notifier_msg_pending</key>
