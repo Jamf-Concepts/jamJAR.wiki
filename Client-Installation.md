@@ -17,3 +17,5 @@ The jamJAR's [postflight](https://github.com/dataJAR/jamJAR/tree/master/postflig
 If the default Management Action.app is not required for notifications, then the replacement application needs to be deployed.
 
 If this application is defined within [jamJAR preferences](https://github.com/dataJAR/jamJAR/wiki/jamJAR-Preferences#notifier_path) but not deployed, then no notifications are sent when a user is logged in. The only notifications will be from Munki status over the loginwindow.
+
+For some of the new workflows in jamJAR 2.0+ [Notifier](https://github.com/dataJAR/Notifier) is required, as well as this being enabled by setting the [datajar_notifier](https://github.com/dataJAR/jamJAR/wiki/jamJAR-Preferences#datajar_notifier) key to `True` in jamJAR's preferences.
