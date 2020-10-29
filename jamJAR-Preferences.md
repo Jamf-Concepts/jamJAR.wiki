@@ -51,14 +51,14 @@ The log rotates at midnight & appends the date to the old file.
 As of jamJAR 2.0+:
 The log rotates every 10MB, not archiving older versions.
 
-Defaults to: `/var/log`
+Defaults to - string: `/var/log`
 
 ### log_file_name
 Requires jamJAR 2.0+
 
 Name for the log file created in the dir specified in log_file_dir, .log is appended to the name. 
 
-Defaults to: `jamJAR`
+Defaults to - string: `jamJAR`
 
 ### notifier_msg_installed
 
@@ -70,7 +70,7 @@ These are then passed the following:
 1. Item Name (i.e. Google Chrome).
 2. Item Version (i.e. 56.0.2924.87).
 
-Defaults to: `%s %s has been installed`, where the first `%s` it the item name and the second `%s` the version.
+Defaults to - string: `%s %s has been installed`, where the first `%s` it the item name and the second `%s` the version.
 
 ### notifier_msg_nopending
 
@@ -78,7 +78,7 @@ Defaults to: `%s %s has been installed`, where the first `%s` it the item name a
 
 The notification text to display when all pending updates have been installed.
 
-Defaults to: `No updates pending`
+Defaults to - string: `No updates pending`
 
 ### notifier_msg_osupdatespending
 Requires jamJAR 2.0+
@@ -93,7 +93,7 @@ Example below shows this workflow with a re-branded [Notifier](https://github.co
 
 ![](https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR-macosupdates.gif)
 
-Defaults to: `macOS Updates available. Click here for more details`
+Defaults to - string: `macOS Updates available. Click here for more details`
 
 ### notifier_msg_pending
 
@@ -103,13 +103,13 @@ The notification text to display when there are updates pending.
 
 Currently blocking apps or apps requiring a restart action will all trigger this notification.
 
-Defaults to: `Logout to complete pending updates`
+Defaults to - string: `Logout to complete pending updates`
 
 ### notifier_msg_title
 
 The notification text title. 
 
-Defaults to: `jamJAR`
+Defaults to - string: `jamJAR`
 
 ### notifier_msg_uptodate
 
@@ -119,7 +119,7 @@ The notification text to display when a jamJAR policy is initiated via Self Serv
 
 This requires 1 string placeholders (`%s`), which defaults to Item Name (i.e. Google Chrome).
 
-Defaults to: `Latest version of %s is installed.`, where `%s` is the items name.
+Defaults to - string: `Latest version of %s is installed.`, where `%s` is the items name.
 
 ### notifier_path
 
@@ -127,7 +127,7 @@ The path of the application sending the notifications.
 
 If this is defined within jamJAR preferences but is missing, then no notifications are sent when a user is logged in. The only notifications will be from Munki status over the loginwindow.
 
-Defaults to: `/Library/Application Support/JAMF/bin/Management  Action.app/Contents/MacOS/Management Action`
+Defaults to - string: `/Library/Application Support/JAMF/bin/Management  Action.app/Contents/MacOS/Management Action`
 
 ### notifier_sender_id
 
@@ -135,7 +135,7 @@ The bundle ID of the application that sent the notification, if using only [term
 
 Note, Jamf's Management Action doesn't use this.
 
-Defaults to: `com.jamfsoftware.selfservice`
+Defaults to - string: `com.jamfsoftware.selfservice`
 
 ### datajar_notifier
 
@@ -148,19 +148,19 @@ With jamJAR 2.0+ this changes the notifications sent.
 
 (NOTE: If using [Notifier](https://github.com/dataJAR/Notifier) you can set all notifications to Alert or Banner via a notifications configuration profile)
 
-Defaults to: `False`
+Defaults to - boolean: `False`
 
 ### datajar_notifier_logout_button
 Requires jamJAR 2.0+ and `datajar_notifier` to be set to `True`
 
 Sets the title for the logout button shown in the Alert notifications.
 
-Defaults to: `Logout`
+Defaults to - string: `Logout`
 
 ### delete_secure_auth
 Requires jamJAR 2.0+
 
 If set to `True`, deletes the `AdditionalHttpHeaders key` in `/private/var/root/Library/Preferences/ManagedInstalls.plist`
 
-Defaults to: `False`
+Defaults to - boolean: `False`
 
