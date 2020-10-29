@@ -52,7 +52,7 @@ The log rotates every 10MB, not archiving older versions.
 Defaults to: `/var/log`
 
 ### log_file_name
-Requires jamJAR 2.0+:
+Requires jamJAR 2.0+
 
 Name for the log file created in the dir specified in log_file_dir, .log is appended to the name. 
 
@@ -79,7 +79,7 @@ The notification text to display when all pending updates have been installed.
 Defaults to: `No updates pending`
 
 ### notifier_msg_osupdatespending
-Requires jamJAR 2.0+:
+Requires jamJAR 2.0+
 
 The notification text to display when macOS updates are pending.
 
@@ -105,7 +105,7 @@ Defaults to: `Logout to complete pending updates`
 
 ### notifier_msg_title
 
-The notification texts title. 
+The notification text title. 
 
 Defaults to: `jamJAR`
 
@@ -131,7 +131,7 @@ Defaults to: `/Library/Application Support/JAMF/bin/Management  Action.app/Conte
 
 The bundle ID of the application that sent the notification, if using only [terminal-notifier](https://github.com/julienXX/terminal-notifier) or [Notifier](https://github.com/dataJAR/Notifier), this should be `/Applications/Managed Software Center.app` (or whatever the path to MSC is, if using MSC).
 
-Note, Jamfs Management Action doesn't use this.
+Note, Jamf's Management Action doesn't use this.
 
 Defaults to: `com.jamfsoftware.selfservice`
 
@@ -149,18 +149,16 @@ With jamJAR 2.0+ this changes the notifications sent.
 Defaults to: `False`
 
 ### datajar_notifier_logout_button
-Requires jamJAR 2.0+ and `datajar_notifier` to be set to `True`:
+Requires jamJAR 2.0+ and `datajar_notifier` to be set to `True`
 
 Sets the title for the logout button shown in the Alert notifications.
 
 Defaults to: `Logout`
 
 ### delete_secure_auth
-Requires jamJAR 2.0+:
+Requires jamJAR 2.0+
 
 If set to `True`, deletes the `AdditionalHttpHeaders key` in `/private/var/root/Library/Preferences/ManagedInstalls.plist`
 
 Defaults to: `False`
-
-
 
