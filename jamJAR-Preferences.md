@@ -36,7 +36,7 @@ If any keys are not set, then the below defaults are used.
 <key>datajar_notifier</key>
 <false/>
 <key>datajar_notifier_logout_button</key>
-<false/>
+<string>Logout</string>
 <key>delete_secure_auth</key>
 <false/>
 ```
