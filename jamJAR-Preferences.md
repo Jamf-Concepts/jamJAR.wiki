@@ -89,7 +89,7 @@ Also requires that the `datajar_notifier` is set to `True` and is deployed to ma
 
 Example below shows this workflow with a re-branded [Notifier](https://github.com/dataJAR/Notifier) and [Munki](https://github.com/munki/munki) via [munki_rebrand](https://github.com/ox-it/munki-rebrand)
 
-![](https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR-macosupdates.mov)
+![](https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR-macosupdates.gif)
 
 Defaults to: `macOS Updates available. Click here for more details`
 
