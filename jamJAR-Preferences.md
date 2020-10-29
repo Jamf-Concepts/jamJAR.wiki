@@ -141,8 +141,8 @@ Boolean that determines if jamjar should use the datajar notifier for notificati
 
 With jamJAR 2.0+ this changes the notifications sent.
 
-• If any pending notification is to be sent for either [macOS updates](https://github.com/dataJAR/jamJAR/wiki/jamJAR-Preferences/_edit#notifier_msg_osupdatespending) or [other updates](https://github.com/dataJAR/jamJAR/wiki/jamJAR-Preferences/_edit#notifier_msg_nopending) , a persistent Alert notification is sent.
-• Other notifications will be the banner, non-persistent notification.
+* If any pending notification is to be sent for either [macOS updates](https://github.com/dataJAR/jamJAR/wiki/jamJAR-Preferences/_edit#notifier_msg_osupdatespending) or [other updates](https://github.com/dataJAR/jamJAR/wiki/jamJAR-Preferences/_edit#notifier_msg_nopending) , a persistent Alert notification is sent.
+* Other notifications will be the banner, non-persistent notification.
 
 (NOTE: If using [Notifier](https://github.com/dataJAR/Notifier) you can set all notifications to Alert or Banner via a notifications configuration profile)
 
