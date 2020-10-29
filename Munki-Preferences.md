@@ -7,8 +7,6 @@ When using Munki in the context of jamJAR, the following preferences for Munki s
 ### Example
 
 ```
-<key>AppleSoftwareUpdatesOnly</key>
-<false/>
 <key>ClientIdentifier</key>
 <string>arbitrary_name</string>
 <key>InstallAppleSoftwareUpdates</key>
@@ -18,12 +16,6 @@ When using Munki in the context of jamJAR, the following preferences for Munki s
 <key>SuppressUserNotification</key>
 <true/>
 ```
-
-### AppleSoftwareUpdatesOnly
-
-This key when set to True, only installs updates from an Apple Software Update server. No munki repository is needed or used. 
-
-_Not typically used with jamJAR._
 
 ### ClientIdentifier
 
@@ -35,9 +27,11 @@ _Should be set to either a value of the manifest in your jamJAR Munki repo, or `
 
 ### InstallAppleSoftwareUpdates
 
-Currently, jamJAR has not been tested with Apple Software Updates. Therefore this key should be set to false for now. 
+Set this to `True` to enable installation of macOS updates with jamJAR 2.0+.
 
-_Not used with jamJAR._
+This also relates to [notifier_msg_osupdatespending](https://github.com/dataJAR/jamJAR/wiki/jamJAR-Preferences#notifier_msg_osupdatespending)
+
+_Can be used with jamJAR 2.0+_
 
 ### LocalOnlyManifest
 
@@ -45,14 +39,9 @@ When a LocalOnlyManifest is defined, Munki will use this over a manifest found w
 
 _Required for jamJAR. `Manifest.plist` is fine to use in most situations_
 
-### ManagedInstallDir
-
-By default, Munki sets this to `/Library/Managed Installs/`, this can be changed by the admin & if changed. jamJAR will pick up the path that the admin defines. 
-
-_Not typically used with jamJAR._
 
 ### SuppressUserNotification
 
 Set this to `True` to stop Munki from launching Managed Software Centre when updates are available or pending. 
 
-_Optional in jamJAR, depending on your requirements_
+_Optional in jamJAR. Most environments would have this set to `True` to have jamJAR present the notifications._
