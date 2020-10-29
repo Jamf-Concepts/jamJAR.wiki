@@ -33,6 +33,10 @@ If any keys are not set, then the below defaults are used.
 <string>com.jamfsoftware.selfservice.mac</string>
 <key>datajar_notifier</key>
 <false/>
+<key>datajar_notifier_logout_button</key>
+<false/>
+<key>delete_secure_auth</key>
+<false/>
 ```
 
 ### log_file_dir
