@@ -83,11 +83,12 @@ Requires jamJAR 2.0+:
 
 The notification text to display when macOS updates are pending.
 
-This leverages [Manual Apple Updates in Munki 5] (https://github.com/munki/munki/wiki/manual-apple-updates-in-Munki-5).
+This leverages [Manual Apple Updates in Munki 5](https://github.com/munki/munki/wiki/manual-apple-updates-in-Munki-5)
 
 Also requires that the `datajar_notifier` is set to `True` and is deployed to macOS clients and that Munki is has the `InstallAppleSoftwareUpdates` set to `True`
 
-Example below shows this workflow with a re-branded [Notifier](https://github.com/dataJAR/Notifier) and [Munki](https://github.com/munki/munki) via [munki_rebrand](https://github.com/ox-it/munki-rebrand)_
+Example below shows this workflow with a re-branded [Notifier](https://github.com/dataJAR/Notifier) and [Munki](https://github.com/munki/munki) via [munki_rebrand](https://github.com/ox-it/munki-rebrand)
+
 ![](https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR-macosupdates.mov)
 
 Defaults to: `macOS Updates available. Click here for more details`
