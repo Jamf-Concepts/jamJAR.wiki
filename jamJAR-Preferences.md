@@ -81,10 +81,14 @@ Defaults to: `No updates pending`
 ### notifier_msg_osupdatespending
 Requires jamJAR 2.0+:
 
-_Example below showing re-branded [Notifier](https://github.com/dataJAR/Notifier) and [Munki](https://github.com/munki/munki) via [munki_rebrand](https://github.com/ox-it/munki-rebrand)_
-![](https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR-macosupdates.mov)
-
 The notification text to display when macOS updates are pending.
+
+This leverages [Manual Apple Updates in Munki 5] (https://github.com/munki/munki/wiki/manual-apple-updates-in-Munki-5).
+
+Also requires that the `datajar_notifier` is set to `True` and is deployed to macOS clients and that Munki is has the `InstallAppleSoftwareUpdates` set to `True`
+
+Example below shows this workflow with a re-branded [Notifier](https://github.com/dataJAR/Notifier) and [Munki](https://github.com/munki/munki) via [munki_rebrand](https://github.com/ox-it/munki-rebrand)_
+![](https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR-macosupdates.mov)
 
 Defaults to: `macOS Updates available. Click here for more details`
 
@@ -137,13 +141,6 @@ Boolean that determines if jamjar should use the datajar notifier for notificati
 With jamJAR 2.0+ this changes the notifications sent to use be either alert of banner as per: <LINK TO ADD?>
 
 Defaults to: `False`
-
-### datajar_notifier_logout_button
-Requires jamJAR 2.0+ and `datajar_notifier` to be set to `True`:
-
-Sets the title for the logout button shown in the Alert notifications.
-
-Defaults to: `Logout`
 
 ### datajar_notifier_logout_button
 Requires jamJAR 2.0+ and `datajar_notifier` to be set to `True`:
