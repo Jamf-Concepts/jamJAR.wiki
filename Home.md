@@ -37,10 +37,6 @@ This is covered in the following:
 
 * [[Step-by-Step]]
 
-# Deployment
-
-* [[Munki for the Jamf Admin]]
-
 # Stupid jamJAR Tricks
 
 * [[Install Cached Packages]]
