@@ -81,7 +81,8 @@ Defaults to: `No updates pending`
 ### notifier_msg_osupdatespending
 Requires jamJAR 2.0+:
 
-<LINK TO ADD>
+_Example below showing re-branded [Notifier](https://github.com/dataJAR/Notifier) and [Munki](https://github.com/munki/munki) via [munki_rebrand](https://github.com/ox-it/munki-rebrand)_
+![](https://github.com/dataJAR/jamJAR/blob/master/images/jamJAR-macosupdates.mov)
 
 The notification text to display when macOS updates are pending.
 
