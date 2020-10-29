@@ -41,7 +41,13 @@ If any keys are not set, then the below defaults are used.
 
 ### log_file_dir
 
-This is the directory in which the log file is created, this is created via the jamJAR postflight after every run. The log rotates at midnight & appends the date to the old file.
+This is the directory in which the log file is created, this is created via the jamJAR postflight after every run. 
+
+Prior to jamJAR 2.0:
+The log rotates at midnight & appends the date to the old file.
+
+As of jamJAR 2.0+:
+The log rotates every 10MB, not archiving older versions.
 
 Defaults to: `/var/log`
 
