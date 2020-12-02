@@ -33,6 +33,14 @@ This also relates to [notifier_msg_osupdatespending](https://github.com/dataJAR/
 
 _Can be used with jamJAR 2.0+_
 
+### UnattendedAppleUpdates
+
+Set this to `True` to enable unattended installation of macOS updates with jamJAR 2.0+ as well as notifications of pending macOS Updates.
+
+This also relates to [notifier_msg_osupdatespending](https://github.com/dataJAR/jamJAR/wiki/jamJAR-Preferences#notifier_msg_osupdatespending)
+
+_Can be used with jamJAR 2.0+_
+
 ### LocalOnlyManifest
 
 When a LocalOnlyManifest is defined, Munki will use this over a manifest found within the Munki repo. The manifest that matches the [ClientIdentifier](https://github.com/dataJAR/jamJAR/wiki/Munki-Preferences#clientidentifier) is then only used for retrieving the Catalogs to search for items within.
