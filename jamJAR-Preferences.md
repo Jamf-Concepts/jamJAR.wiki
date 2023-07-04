@@ -35,6 +35,8 @@ If any keys are not set, then the below defaults are used.
 <string>com.jamfsoftware.selfservice.mac</string>
 <key>datajar_notifier</key>
 <false/>
+<key>datajar_notifier_always_pending_notify</key>
+<true/>
 <key>datajar_notifier_logout_button</key>
 <string>Logout</string>
 <key>delete_secure_auth</key>
@@ -149,6 +151,13 @@ With jamJAR 2.0+ this changes the notifications sent.
 (NOTE: If using [Notifier](https://github.com/dataJAR/Notifier) you can set all notifications to Alert or Banner via a notifications configuration profile)
 
 Defaults to - boolean: `False`
+
+### datajar_notifier_always_pending_notify
+Requires jamJAR 2.1+ and `datajar_notifier` to be set to `True`
+
+Set to `False` to have jamJAR only notify when more pending apple updates and installs are found than the prior run, where the default (`True`) notifies of pending apple updates and installs for every run.
+
+Defaults to - boolean: `True`
 
 ### datajar_notifier_logout_button
 Requires jamJAR 2.0+ and `datajar_notifier` to be set to `True`
