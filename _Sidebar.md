@@ -16,6 +16,7 @@
 * [[Step by Step]]
 * [[Logging]]
 * [[CLI Reference]]
+* [[Troubleshooting]]
 
 ### Stupid jamJAR Tricks
 * [[Install Cached Packages]]
