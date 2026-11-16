@@ -99,4 +99,4 @@ If `$8` is not set, the manifest is updated but Munki is not triggered — the i
 
 ## Pending Notifications at Login
 
-The `com.jamf.jamJAR` LaunchAgent runs `jamJAR --process-pending` at each Aqua-session login. This surfaces or clears pending-item notifications for the logged-in user without triggering a full Munki run.
+The `com.jamf.jamJAR` LaunchAgent runs `jamJAR --process-pending` at each Aqua-session login. This surfaces or clears pending-item notifications for the logged-in user without triggering a full Munki run. (When using Notifier only).
