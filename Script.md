@@ -1,6 +1,6 @@
 ### Introduction
 
-This page details jamJAR's script, which can found [here.](https://github.com/dataJAR/jamJAR/tree/master/script)
+This page details jamJAR's script, which can found [here.](https://github.com/Jamf-Concepts/jamJAR/blob/master/policy%20script/jamJAR.sh)
 
 ### Parameters
 
@@ -8,9 +8,20 @@ jamJAR's script has several parameters, for assignment when called via a Jamf Pr
 
 Parameters $4, $5, $6 & $7 need to have the ItemName for one or more items within the Munki repo (i.e. GoogleChrome).
 
-As of 1.2, you can supply one or more ItemNames into the parameters $4 - $7 below separated by commas and a space.
+You can supply one or more ItemNames into the parameters $4 - $7 below separated by commas.
 
-ex. `GoogleChrome, Firefox, Slack`
+ex. `GoogleChrome,Firefox,Slack`
+
+Parameters $8 and $9 are optional.
+
+| Parameter | Description|
+|---|---|
+| `$4` | Add to installs (comma-separated) |
+| `$5` | Remove from installs (comma-separated) |
+| `$6` | Add to uninstalls (comma-separated) |
+| `$7` | Remove from uninstalls (comma-separated) |
+| `$8` | **Force mode** — set any value to force immediate install/uninstall. The "ENGAGE" keyword is no longer required; any non-empty string enables force mode. |
+| `$9` | **Verbose mode** — set any value to enable verbose logging to `/var/log/jamJAR.log`. |
 
 #### Parameter Length
 
@@ -36,8 +47,26 @@ This will result in jamJAR instructing Munki to uninstall the App using the meth
 
 If the $7 parameter is defined, this item is removed from the [LocalOnlyManifest's](https://github.com/dataJAR/jamJAR/wiki/Munki-Preferences#localonlymanifest) managed_uninstalls array.
 
-### $8 (Yolo Mode)
+### $8 (Force Mode)
 
-$8 if set to `ENGAGE`, the jamJAR script runs Munki using 1st the `managedsoftwareupdate --checkonly` then `managedsoftwareupdate --installonly` options.
+If any value is passed to $8, then force the immediate install/uninstall of the action passed to $4 or $6. 
 
-Affectively forcing the installation/uninstallation of the defined items & any pending items.
+### $9 (Verbose Mode)
+
+If any value is passed to $9 then enable verbose logging to `/var/log/jamJAR.log` is enabled.
+
+### How the script calls the binary
+
+Each title in a comma-separated parameter is passed individually to the binary:
+
+```
+/usr/local/munki/jamJAR --add-to-installs <title> [--force] [--verbose]
+/usr/local/munki/jamJAR --remove-from-installs <title> [--force] [--verbose]
+/usr/local/munki/jamJAR --add-to-uninstalls <title> [--force] [--verbose]
+/usr/local/munki/jamJAR --remove-from-uninstalls <title> [--force] [--verbose]
+```
+
+### Log streaming
+
+The script uses `tail -f /var/log/jamJAR.log` during each call so binary output is surfaced
+in the Jamf Pro policy log in real time.
