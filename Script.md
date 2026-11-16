@@ -2,6 +2,17 @@
 
 This page details jamJAR's script, which can found [here.](https://github.com/Jamf-Concepts/jamJAR/blob/master/policy%20script/jamJAR.sh)
 
+v3.0 of the policy script will not work with jamJAR < 3.0, due to the way the script interacts with jamJAR.
+
+With 3.0+, Each title in a comma-separated parameter is passed individually to the binary:
+
+```
+/usr/local/munki/jamJAR --add-to-installs <title> [--force] [--verbose]
+/usr/local/munki/jamJAR --remove-from-installs <title> [--force] [--verbose]
+/usr/local/munki/jamJAR --add-to-uninstalls <title> [--force] [--verbose]
+/usr/local/munki/jamJAR --remove-from-uninstalls <title> [--force] [--verbose]
+```
+
 ### Parameters
 
 jamJAR's script has several parameters, for assignment when called via a Jamf Pro policy, these are detailed below.
@@ -54,17 +65,6 @@ If any value is passed to $8, then force the immediate install/uninstall of the 
 ### $9 (Verbose Mode)
 
 If any value is passed to $9 then enable verbose logging to `/var/log/jamJAR.log` is enabled.
-
-### How the script calls the binary
-
-Each title in a comma-separated parameter is passed individually to the binary:
-
-```
-/usr/local/munki/jamJAR --add-to-installs <title> [--force] [--verbose]
-/usr/local/munki/jamJAR --remove-from-installs <title> [--force] [--verbose]
-/usr/local/munki/jamJAR --add-to-uninstalls <title> [--force] [--verbose]
-/usr/local/munki/jamJAR --remove-from-uninstalls <title> [--force] [--verbose]
-```
 
 ### Log streaming
 
