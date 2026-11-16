@@ -13,7 +13,7 @@ Jamf Pro updates items in a Mac Clients jamJAR LocalOnlyManifest & then runs Mun
 * Sends a notification that installs are pending & advises a logout.
 * If an install occurs, updates the clients inventory on Jamf Pro, & the optional jamJAR extension attribute.
 
-With jamJAR 2.0, jamJAR is now a compiled Swift binary (`/usr/local/munki/jamJAR`) rather than a Python/shell postflight script. The postflight script is now a thin bash shim that calls the binary. A LaunchAgent runs pending-notification processing at user login (Notifier only).
+With jamJAR 3.0, jamJAR is now a compiled Swift binary (`/usr/local/munki/jamJAR`) rather than a Python/shell postflight script. The postflight script is now a thin bash shim that calls the binary. A LaunchAgent runs pending-notification processing at user login (Notifier only).
 
 # Requirements
 
@@ -22,7 +22,7 @@ To start using jamJAR, the following requirements must be met:
 * A working & tested [Munki 5.1+](https://github.com/munki/munki) setup.
 * A working & tested [Jamf Pro](https://www.jamf.com/products/jamf-pro/) instance is also needed.
 
-jamJAR < 2.0 required Munki's python (`/usr/local/munki/munki-python`), but jamJAR 2.0 removes that requirement as it's written in Swift.
+jamJAR < 3.0 required Munki's python (`/usr/local/munki/munki-python`), but jamJAR 3.0+ removes that requirement as it's written in Swift.
 
 # Client Setup
 
