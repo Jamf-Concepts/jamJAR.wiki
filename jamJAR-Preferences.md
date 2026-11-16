@@ -1,6 +1,8 @@
 ### Introduction
 
-With jamJAR 3.0+, there has been a number of changes to jamJAR's configuration, as such the below has sections for jamJAR < 3.0 and 3.0+
+With jamJAR 3.0+, there have been a number of changes to jamJAR's configuration, as such the below has sections for jamJAR < 3.0 and 3.0+.
+
+Whilst the jamJAR < 3.0 preferences are listed below, the rest of the documentation has been updated with 3.0+ in mind. 
 
 * [jamJAR 3.0+ preferences](#jamjar-3.0)
 * [jamJAR < 3.0 preferences](#jamjar-pre-3.0)
